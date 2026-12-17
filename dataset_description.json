@@ -1,0 +1,28 @@
+{
+  "Name": "EEG data recorded during spoken and imagined speech interaction with a simulated robot",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Rekrut, Maurice",
+    "Mohamed Selim, Abdulrahman"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.21.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.15516012",
+      "URL": "https://zenodo.org/records/15516012",
+      "Version": "1"
+    }
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The study was approved by the ethical review board of the Faculty of Mathematics and Computer Science at Saarland University. (Source: https://doi.org/10.5281/zenodo.15516012)"
+  ]
+}
