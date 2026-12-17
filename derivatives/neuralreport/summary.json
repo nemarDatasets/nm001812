@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-16T13:31:39+00:00",
-  "dataset_id": "zenodo_15516012.claiming-g2-drain-s15",
+  "generated_at": "2026-12-17T15:01:44+00:00",
+  "dataset_id": "nm001812",
   "dataset_title": "EEG data recorded during spoken and imagined speech interaction with a simulated robot",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -205,7 +205,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261216T133131Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T150139Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -223,30 +223,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "e0c0142b251377ce",
+      "cache_root": "dfb03fffe61d3bbb",
       "complete": true
     },
-    "generated_at": "2026-12-16T13:31:31+00:00",
-    "invocation_id": "f7046af2702b4e3291fdaf10b63d3c13",
+    "generated_at": "2026-12-17T15:01:39+00:00",
+    "invocation_id": "70554efca8794f498e263ccdad93723b",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00019827485084533691,
-        "overview": 0.0006360113620758057,
-        "data_volume": 0.001549944281578064,
-        "study_overview": 0.6255151629447937,
-        "sensor3d": 0.000138893723487854,
-        "events": 0.005461841821670532,
+        "verdict": 0.00025203824043273926,
+        "overview": 0.0007053464651107788,
+        "data_volume": 0.0015874654054641724,
+        "study_overview": 0.2626108080148697,
+        "sensor3d": 0.0001337677240371704,
+        "events": 0.004910066723823547,
         "evoked": 3.084540367126465e-06,
-        "decoding": 1.9222497940063477e-06,
-        "drop_grid": 1.952052116394043e-06,
-        "encoding": 1.8030405044555664e-06,
-        "connectivity": 1.4007091522216797e-06,
-        "config": 0.005637601017951965,
-        "runtime": 0.00012573599815368652
+        "decoding": 1.8030405044555664e-06,
+        "drop_grid": 1.7285346984863281e-06,
+        "encoding": 1.7434358596801758e-06,
+        "connectivity": 2.130866050720215e-06,
+        "config": 0.004944056272506714,
+        "runtime": 0.00011768937110900879
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -254,7 +254,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-16T13:31:31+00:00",
+      "recorded_at": "2026-12-17T15:01:39+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -262,19 +262,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 2.369123861193657,
-      "accounted_s": 2.2531866878271103,
-      "overhead_s": 0.11593717336654663,
+      "total_s": 0.6128023415803909,
+      "accounted_s": 0.4961400181055069,
+      "overhead_s": 0.11666232347488403,
       "phases": {
-        "events loading (Study.run)": 0.9078649878501892,
-        "events url map": 0.6392151117324829,
-        "figures build": 0.002757743000984192,
-        "verdict": 0.0004274994134902954,
-        "report + figures": 0.7029213458299637
+        "events loading (Study.run)": 0.15521058440208435,
+        "events url map": 0.007365003228187561,
+        "figures build": 0.0024450719356536865,
+        "verdict": 0.0001782625913619995,
+        "report + figures": 0.3309410959482193
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T133131Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T150139Z_validation.single.html"
   },
   "failures": []
 }
