@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Rekrut, Maurice": {
+      "orcid": "0000-0002-5829-5409"
+    },
+    "Mohamed Selim, Abdulrahman": {
+      "orcid": "0000-0002-4984-6686"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15516012",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001812",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001812",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG data recorded during spoken and imagined speech interaction with a simulated robot",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "9.46 GB (32 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 15 participants (about 21 hours in total) collected during spoken and imagined speech interaction with a simulated robot. The data were converted to BIDS with BrainVision-format EEG, task-spokenimaginedspeech, for subjects sub-01 to sub-15. The dataset supports research on speech-based brain-computer interfaces and human-robot interaction.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "imagined speech"
+    },
+    {
+      "term": "spoken speech"
+    },
+    {
+      "term": "human-robot interaction"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "dec3262b673f1e91633172c03c9899d33a917618290786c3dc1ca79b8724ac97"
+}
