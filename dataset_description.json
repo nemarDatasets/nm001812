@@ -21,8 +21,11 @@
       "Version": "1"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "EthicsApprovals": [
     "The study was approved by the ethical review board of the Faculty of Mathematics and Computer Science at Saarland University. (Source: https://doi.org/10.5281/zenodo.15516012)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1109/SMC53654.2022.9945071"
   ]
 }

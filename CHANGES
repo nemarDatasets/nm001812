@@ -1,2 +1,7 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Expand README.md (renamed from README) with participant summary, spoken/imagined speech maze-navigation paradigm, explicit note on absence of events.tsv/trial markers, 67-channel 500 Hz EEG specifications, and BIDS directory layout including derivatives/neuralreport/.
+  - Remove contradictory sentence claiming EthicsApprovals was omitted, keeping the Saarland University ethical review board approval consistent with dataset_description.json.
+  - Scrub acquisition timestamps in all 15 sub-*_scans.tsv files to n/a and write official NEMAR CC-BY-4.0 LICENSE file.
+
+1.0.0	2026-12-17
   - Initial BIDS conversion from Zenodo 15516012.
