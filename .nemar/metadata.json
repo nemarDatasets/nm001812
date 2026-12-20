@@ -1,6 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "EEG data recorded during spoken and imagined speech interaction with a simulated robot",
+  "description": "Continuous 64-channel scalp EEG recorded from 15 healthy adults during overt (spoken) and imagined (silent) speech interaction with a simulated robot navigating a maze. Participants issued five commands (left, right, up, pick, push). The dataset supports research on silent speech brain-computer interfaces and transfer from overt to imagined speech.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Rekrut, Maurice": {
       "orcid": "0000-0002-5829-5409"
@@ -9,6 +13,26 @@
       "orcid": "0000-0002-4984-6686"
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "imagined speech"
+    },
+    {
+      "term": "spoken speech"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "silent speech"
+    },
+    {
+      "term": "human-robot interaction"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.15516012",
@@ -24,16 +48,18 @@
       "identifier": "https://nemar.org/dataset/nm001812",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1109/SMC53654.2022.9945071",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "EEG data recorded during spoken and imagined speech interaction with a simulated robot",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "9.46 GB (32 files)"
   ],
@@ -44,25 +70,9 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "EEG recordings from 15 participants (about 21 hours in total) collected during spoken and imagined speech interaction with a simulated robot. The data were converted to BIDS with BrainVision-format EEG, task-spokenimaginedspeech, for subjects sub-01 to sub-15. The dataset supports research on speech-based brain-computer interfaces and human-robot interaction.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "imagined speech"
-    },
-    {
-      "term": "spoken speech"
-    },
-    {
-      "term": "human-robot interaction"
-    },
-    {
-      "term": "brain-computer interface"
-    }
-  ],
-  "source_hash": "dec3262b673f1e91633172c03c9899d33a917618290786c3dc1ca79b8724ac97"
+  "methods_description": "EEG was recorded at 500 Hz from 64 channels placed in the extended 10/20 system plus 3 auxiliary MISC channels. Participants controlled a simulated robot in a maze using five spoken and imagined speech commands. Recordings were converted to BrainVision BIDS format.",
+  "source_hash": "fc380bd2c4f86f6948fbd0708cc3403b3b81c15492e6b0509fe5d158626834b3"
 }
