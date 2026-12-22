@@ -1,8 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "EEG data recorded during spoken and imagined speech interaction with a simulated robot",
-  "description": "Continuous 64-channel scalp EEG recorded from 15 healthy adults during overt (spoken) and imagined (silent) speech interaction with a simulated robot navigating a maze. Participants issued five commands (left, right, up, pick, push). The dataset supports research on silent speech brain-computer interfaces and transfer from overt to imagined speech.",
+  "description": "Continuous 64-channel scalp EEG recorded from 15 healthy adult participants during spoken (overt) and imagined (silent) speech interaction with a simulated robot navigating a maze. Participants issued five commands (left, right, up, pick, push) to control the robot. The dataset supports research on silent speech brain-computer interfaces and transfer from overt to silent speech.",
+  "methods_description": "EEG was recorded at 500 Hz from 64 channels arranged in the extended 10/20 system plus 3 auxiliary MISC channels. Participants controlled a simulated robot in a maze using five spoken and imagined speech commands. Recordings were converted from FIF to BrainVision format in BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,13 +22,16 @@
       "term": "imagined speech"
     },
     {
-      "term": "spoken speech"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
       "term": "silent speech"
+    },
+    {
+      "term": "overt speech"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "human-robot interaction"
@@ -50,9 +54,9 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.1109/SMC53654.2022.9945071",
+      "identifier": "10.1109/SMC53654.2022.9945447",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -73,6 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "EEG was recorded at 500 Hz from 64 channels placed in the extended 10/20 system plus 3 auxiliary MISC channels. Participants controlled a simulated robot in a maze using five spoken and imagined speech commands. Recordings were converted to BrainVision BIDS format.",
-  "source_hash": "fc380bd2c4f86f6948fbd0708cc3403b3b81c15492e6b0509fe5d158626834b3"
+  "source_hash": "b47cba226a97915a5fc731ede7890e06cca331d02fcbecc032b27f87fe2bc30d"
 }
