@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG data recorded during spoken and imagined speech interaction with a simulated robot",
-  "description": "Continuous 64-channel scalp EEG recorded from 15 healthy adult participants during spoken (overt) and imagined (silent) speech interaction with a simulated robot navigating a maze. Participants issued five commands (left, right, up, pick, push) to control the robot. The dataset supports research on silent speech brain-computer interfaces and transfer from overt to silent speech.",
-  "methods_description": "EEG was recorded at 500 Hz from 64 channels arranged in the extended 10/20 system plus 3 auxiliary MISC channels. Participants controlled a simulated robot in a maze using five spoken and imagined speech commands. Recordings were converted from FIF to BrainVision format in BIDS.",
+  "description": "Continuous 64-channel scalp EEG recordings from 15 healthy adults performing spoken (overt) and imagined (silent) speech to control a simulated robot navigating a maze. Participants used five commands: left, right, up, pick, and push. The data support research on silent speech brain-computer interfaces and on transfer from overt to silent speech. The recordings total about 21 hours and are provided in BIDS format with BrainVision files.",
+  "methods_description": "EEG was recorded at 500 Hz from 64 channels placed according to the extended 10/20 system, plus 3 auxiliary MISC channels. Participants controlled a simulated robot in a maze on a screen with five overt and imagined speech commands. The study was approved by the ethical review board of the Faculty of Mathematics and Computer Science at Saarland University.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,6 +35,12 @@
     },
     {
       "term": "human-robot interaction"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "speech imagery"
     }
   ],
   "related_identifiers": [
@@ -77,5 +83,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b47cba226a97915a5fc731ede7890e06cca331d02fcbecc032b27f87fe2bc30d"
+  "source_hash": "fd13ae13aa0b2edcc1d8fe5d16213d03d6ac24c4ecce757116c6148e81f0ddf7"
 }
