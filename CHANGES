@@ -1,3 +1,6 @@
+1.0.2	2026-12-22
+  - Reconciled derivatives/neuralreport/report.html annex pointer to the verified S3 object, corrected the companion SMC 2022 paper DOI in ReferencesAndLinks to 10.1109/SMC53654.2022.9945447, and scrubbed scheduler metadata in derivatives/neuralreport/summary.json; bumped Version to 1.0.2.
+
 1.0.1	2026-12-20
   - Expand README.md (renamed from README) with participant summary, spoken/imagined speech maze-navigation paradigm, explicit note on absence of events.tsv/trial markers, 67-channel 500 Hz EEG specifications, and BIDS directory layout including derivatives/neuralreport/.
   - Remove contradictory sentence claiming EthicsApprovals was omitted, keeping the Saarland University ethical review board approval consistent with dataset_description.json.
