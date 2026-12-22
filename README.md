@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001812-blue)](https://doi.org/10.82901/nemar.nm001812)
+
 # EEG data recorded during spoken and imagined speech interaction with a simulated robot
 
 This BIDS dataset contains continuous scalp EEG recordings from **15 healthy adult participants** (`sub-01` through `sub-15`, **15 recordings**, **21.06 hours** total) recorded during spoken (overt) and imagined (silent) speech interaction with a simulated robot navigating a maze.
